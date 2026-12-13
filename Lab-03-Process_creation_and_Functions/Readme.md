@@ -34,8 +34,6 @@ After fork  | My PID: 5060
 After fork  | My PID: 5061
 ```
 
-![fork simple output](images/fork_simple_output.png)
-
 ---
 
 ## 2. Function with no arguments, no return value
